@@ -64,7 +64,7 @@ The dedicated `/protocol` route family presents protocol/standard material to pl
 
 The authoritative machine contract lives in:
 
-`ohi-stack/qrv-api/openapi.yaml`
+`ohi-stack/qrv-api/docs/openapi.json`
 
 Human-readable API reference content may be rendered under `qrv.network/docs/api-reference` or `qrv.network/api-reference`, but it must be generated from or reconciled against the normative OpenAPI contract.
 
